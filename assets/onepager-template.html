@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <style>
+    :root {
+      --bg: #101012;
+      --panel: #18191c;
+      --ink: #f5f0ea;
+      --muted: #bbb3aa;
+      --line: #34363b;
+      --pink: #f2a4be;
+      --amber: #ffd08a;
+      --cyan: #9bd8df;
+      --green: #b9d79f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0;
+    }
+    .sheet {
+      width: 1440px;
+      min-height: 1920px;
+      margin: 0 auto;
+      padding: 56px;
+      background:
+        linear-gradient(180deg, rgba(242, 164, 190, .08), transparent 260px),
+        linear-gradient(90deg, rgba(155, 216, 223, .08), transparent 520px),
+        var(--bg);
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: 58px;
+      line-height: 1.02;
+      font-weight: 850;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 24px;
+      line-height: 1.45;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .meta div {
+      min-height: 86px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: rgba(24, 25, 28, .72);
+    }
+    .meta b {
+      display: block;
+      color: var(--cyan);
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+    .meta span {
+      display: block;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .stage {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: rgba(24, 25, 28, .86);
+    }
+    .stage h2 {
+      margin: 0;
+      padding: 16px 18px;
+      font-size: 26px;
+      line-height: 1.15;
+      color: #101012;
+    }
+    .stage:nth-child(1) h2 { background: var(--pink); }
+    .stage:nth-child(2) h2 { background: var(--cyan); }
+    .stage:nth-child(3) h2 { background: var(--amber); }
+    .stage:nth-child(4) h2 { background: var(--green); }
+    .shot {
+      padding: 14px 16px 15px;
+      border-top: 1px solid var(--line);
+      min-height: 238px;
+    }
+    .shot-title {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .num {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #f5f0ea;
+      color: #101012;
+      font-weight: 850;
+      font-size: 17px;
+      flex: 0 0 auto;
+    }
+    .name {
+      font-size: 22px;
+      line-height: 1.15;
+      font-weight: 800;
+    }
+    dl {
+      margin: 0;
+      display: grid;
+      gap: 6px;
+    }
+    .line {
+      display: grid;
+      grid-template-columns: 46px 1fr;
+      gap: 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    dt {
+      color: var(--muted);
+      font-weight: 700;
+    }
+    dd {
+      margin: 0;
+      color: var(--ink);
+    }
+    .bottom {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .box {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(24, 25, 28, .82);
+      padding: 18px;
+    }
+    .box h3 {
+      margin: 0 0 14px;
+      color: var(--amber);
+      font-size: 24px;
+    }
+    .box ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink);
+      font-size: 19px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header>
+      <h1>{{H1}}</h1>
+      <p class="subtitle">{{SUBTITLE}}</p>
+    </header>
+    <section class="meta">
+      {{META_CARDS}}
+    </section>
+    <section class="timeline">
+      {{STAGES}}
+    </section>
+    <section class="bottom">
+      {{BOTTOM_BOXES}}
+    </section>
+  </main>
+</body>
+</html>

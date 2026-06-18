@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cos Storyboard Onepager"
+  short_description: "将 Cos 拍摄想法生成分镜脚本和一图流海报成品文件"
+  default_prompt: "Use $cos-storyboard-onepager to turn this Cos shoot idea into a Markdown script, one-page HTML, and PNG."
